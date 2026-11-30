@@ -1,0 +1,7 @@
+# pubblico solo la pagina promo
+*
+!.gitignore
+!index.html
+!img_*.jpg
+!logo_comma_bianco.png
+!black-friday.pdf
