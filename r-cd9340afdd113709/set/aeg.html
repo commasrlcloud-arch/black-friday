@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta name="robots" content="noindex"><meta charset="UTF-8"><meta name="viewport" content="width=1170">
+<title>Set AEG 2026</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+@page{size:A4 landscape;margin:0}
+body{font-family:'Inter',-apple-system,'Segoe UI',sans-serif;background:#fff;color:#1e1e1e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:1122px;height:793px;margin:22px auto;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.12);display:flex;flex-direction:column;overflow:hidden;page-break-after:always}
+@media print{.sheet{width:100%;height:100vh;margin:0;box-shadow:none}}
+.head{background:#fff;color:#1a1a1a;display:flex;align-items:center;gap:22px;padding:8px 34px;border-bottom:3px solid var(--accent)}
+.h-title{font-size:21px;font-weight:800}.h-title span{color:var(--accent)}
+.h-sub{font-size:11px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:#999}
+.h-logos{margin-left:auto;display:flex;align-items:center;gap:16px}
+.h-logos img{display:block}
+.h-logos .l-comma{height:17px;filter:brightness(0)}
+.h-logos .l-brand{height:26px}
+.h-logos .l-x{color:#d5d5d5;font-size:19px;font-weight:300}
+.cat-section{flex:1;display:flex;flex-direction:column}
+.cat-section:not(:last-of-type) .cat-grid>.cell:not(:first-child){border-bottom:1px solid #e0e0e0}
+.cat-grid{flex:1;display:grid;grid-template-columns:repeat(4,1fr)}
+.cell{display:flex;flex-direction:column;justify-content:center;padding:6px 11px 5px;background:#fff;overflow:hidden}
+.ctop{flex:0 0 auto;display:flex;gap:8px;align-items:flex-start;min-height:0}
+.cell.empty{background:#fff}
+.thumb{width:82px;height:82px;flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px}
+.thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.noimg{font-size:8px;color:#aaa;text-align:center;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+.cbody{flex:1;min-width:0}
+.cmodel{font-size:11px;font-weight:800;color:#1a1a1a;word-break:break-all}
+.badge-e{display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;border:1.5px solid var(--accent);color:var(--accent);border-radius:50%;font-size:8px;font-weight:900;line-height:1;margin-right:3px;vertical-align:1px}
+.ctype{font-size:8.5px;color:#666;font-weight:600;margin:1px 0 3px;line-height:1.25}
+.cspecs{list-style:none;font-size:8.5px;line-height:1.38;color:#333}
+.cspecs li{position:relative;padding-left:8px;margin-bottom:1px}
+.cspecs li::before{content:'';position:absolute;left:0;top:4px;width:3px;height:3px;border-radius:50%;background:var(--accent)}
+.tag-plus{margin:2px 0 0 90px;font-size:11.5px;font-weight:900;color:var(--accent)}
+.tag-abs{font-size:12px;font-weight:900;color:#1a1a1a;white-space:nowrap}
+.opt-strip{display:flex;align-items:center;gap:16px;background:#fff;padding:6px 34px;border-top:1px solid #e0e0e0}
+.opt-lbl{font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:#bbb;line-height:1.2;flex-shrink:0}
+.mcell{display:flex;align-items:center;gap:10px;flex:1}
+.mthumb{width:60px;height:60px;flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:3px}
+.mthumb img{max-width:100%;max-height:100%;object-fit:contain}
+.mthumb .noimg{font-size:7px}
+.foot{background:#fff;border-top:3px solid var(--accent);display:flex;align-items:center;gap:20px;padding:8px 34px}
+.set-ribbon{display:flex;align-items:center;gap:12px;background:var(--accent);padding:6px 16px;border-radius:4px}
+.set-ribbon .rl{font-size:8.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.85);line-height:1.1;max-width:60px}
+.set-ribbon .rp{font-size:23px;font-weight:900;color:#fff}
+.warranty{display:flex;align-items:center;gap:12px;color:#555;font-size:8.5px;line-height:1.4;max-width:350px}
+.warranty img{height:50px;width:auto;flex-shrink:0}
+.warranty b{color:#1a1a1a}
+.foot-r{margin-left:auto;text-align:right;color:#999;font-size:8.5px;line-height:1.5}
+.cvr{justify-content:center;align-items:center;position:relative;border-top:8px solid var(--accent);border-bottom:8px solid var(--accent)}
+.cvr-box{display:flex;flex-direction:column;align-items:center;gap:2px}
+.cvr-logos{display:flex;align-items:center;gap:34px;margin-bottom:26px}
+.cvr-logos .cvr-comma{height:44px;filter:brightness(0)}
+.cvr-logos .cvr-x{color:#d5d5d5;font-size:40px;font-weight:200}
+.cvr-title{font-size:30px;font-weight:900;letter-spacing:-.3px}
+.cvr-sub{font-size:12px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:#999;margin-top:6px}
+.cvr-date{position:absolute;right:34px;bottom:20px;font-size:8.5px;font-weight:700;color:#999}
+.cvr-foot{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:8.5px;color:#aaa}
+.cat-section.opt{flex:0 0 auto;border-bottom:none}
+.cat-section.opt .cell:first-child{border-right:1px solid rgba(0,0,0,.12);background:#f4f4f4}
+</style></head><body>
+<div class="sheet cvr" style="--accent:#e2001a">
+  <div class="cvr-box">
+    <div class="cvr-logos">
+      <img class="cvr-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="cvr-x">|</span>
+      <img class="cvr-brand" src="img/aeg_logo.png" alt="AEG" style="height:68px" onerror="this.outerHTML='<b style=\'font-size:44px\'>AEG</b>'">
+    </div>
+  </div>
+  <div class="cvr-foot">COMMA SRL &mdash; Via Marcantonio Colonna 3/A, 88100 Catanzaro Lido &mdash; Tel. 0961 360003 &mdash; www.commasrl.eu</div>
+  <div class="cvr-date">Aggiornato al 30/09/2026</div>
+</div><div class="sheet" style="--accent:#e2001a">
+  <div class="head">
+    <div class="h-title">Set <span>Silver</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/aeg_logo.png" alt="AEG" style="height:26px" onerror="this.outerHTML='<b style=\'font-size:20px;letter-spacing:.5px\'>AEG</b>'">
+    </div>
+  </div>
+  <div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HGB64420SM.jpg" alt="HGB64420SM" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HGB64420SM</div>
+          <div class="ctype">Piano Gas Slim Line 60 cm — Serie 6000</div>
+          <ul class="cspecs"><li>4 zone cottura</li><li>Bruciatori SpeedBurner +20%</li><li>Bruciatore Wok multicorona</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HGB75520SM.jpg" alt="HGB75520SM" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HGB75520SM</div>
+          <div class="ctype">Piano Gas Slim Profile 75 cm</div>
+          <ul class="cspecs"><li>Manopole StepPower (9 livelli)</li><li>Bruciatori Speed Burner +20%</li><li>Bruciatore SideWok multicorona</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 80,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HKB95453NB.jpg" alt="HKB95453NB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HKB95453NB</div>
+          <div class="ctype">Piano Gas on Glass FlameLight 90 cm</div>
+          <ul class="cspecs"><li>Indicatori a LED · Hob²Hood</li><li>Manopole StepPower (9 livelli)</li><li>Bruciatori Vertical Flame +20%</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 510,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NIK85M00AZ.jpg" alt="NIK85M00AZ" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NIK85M00AZ</div>
+          <div class="ctype">Piano Induzione SaphirMatt Serie 6000 Doppio Bridge 80 cm</div>
+          <ul class="cspecs"><li>5 zone cottura Windmill</li><li>Funzione Doppio Bridge · FlexiPower Management</li><li>Comandi Slider Touch · 9 livelli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 1.030,00</div>
+    </div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NBU5A20SK.jpg" alt="NBU5A20SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NBU5A20SK</div>
+          <div class="ctype">Forno Serie 5000 SurroundCook 60 cm</div>
+          <ul class="cspecs"><li>9 funzioni di cottura</li><li>Funzione Aqua Cleaning</li><li>Grill 1700 W</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NBU5A20SB.jpg" alt="NBU5A20SB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NBU5A20SB</div>
+          <div class="ctype">Forno Serie 5000 SurroundCook 60 cm</div>
+          <ul class="cspecs"><li>9 funzioni di cottura</li><li>Funzione Aqua Cleaning</li><li>Grill 2300 W</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 30,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NBU5P41SK.jpg" alt="NBU5P41SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NBU5P41SK</div>
+          <div class="ctype">Forno Serie 5000 SurroundCook pirolitico 60 cm</div>
+          <ul class="cspecs"><li>Pyroluxe PLUS (3 cicli di pirolisi)</li><li>9 funzioni di cottura</li><li>Guide telescopiche a 1 livello</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 260,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NG62IC10SK.jpg" alt="NG62IC10SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NG62IC10SK</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 6000</div>
+          <ul class="cspecs"><li>13 coperti · Classe C</li><li>44 dB(A) · AirDry</li><li>8 programmi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NG62IB10SK.jpg" alt="NG62IB10SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NG62IB10SK</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 6000</div>
+          <ul class="cspecs"><li>13 coperti · Classe B</li><li>44 dB(A) · AirDry</li><li>8 programmi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 100,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NG72IA21SK.jpg" alt="NG72IA21SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NG72IA21SK</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 7000</div>
+          <ul class="cspecs"><li>14 coperti · Classe A</li><li>42 dB(A) · AirDry</li><li>8 programmi · Wi-Fi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 320,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/OSC6D181ES.jpg" alt="OSC6D181ES" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">OSC6D181ES</div>
+          <div class="ctype">Frigocongelatore combinato da incasso 177 cm — Serie 6000</div>
+          <ul class="cspecs"><li>269 litri totali</li><li>220 kWh/anno · Low Frost</li><li>FrostMatic · classe B (34 dB)</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/SCE818E8TS.jpg" alt="SCE818E8TS" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>SCE818E8TS</div>
+          <div class="ctype">Frigocongelatore combinato incasso 177 cm — Classe E</div>
+          <ul class="cspecs"><li>216 kWh/anno · classe silenziosità B</li><li>TwinTech Total No Frost · DynamicAir</li><li>FrostMatic · CoolMatic · GreenZone</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 260,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NSC8T751DS.jpg" alt="NSC8T751DS" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NSC8T751DS</div>
+          <div class="ctype">Frigocongelatore combinato da incasso 70 cm — Serie 8000</div>
+          <ul class="cspecs"><li>375 litri · Multispace CustomFlex</li><li>197 kWh/anno</li><li>TwinTech Total No Frost</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 760,00</div>
+    </div><div class="cell empty"></div></div>
+  </div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/NMB6G171SB.jpg" alt="NMB6G171SB" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">NMB6G171SB</div><div class="ctype">Microonde con grill da incasso 45 cm — 17 L</div></div>
+      <div class="tag-abs">&euro; 750,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/NMB6G261UB.jpg" alt="NMB6G261UB" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">NMB6G261UB</div><div class="ctype">Microonde con grill da incasso 45 cm — 26 L</div></div>
+      <div class="tag-abs">&euro; 900,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 2.800,00</span></div>
+    <div class="warranty"><img src="img/aeg_5anni.png" alt="Garanzia 5 anni"><span>Con AEG hai <b>5 anni di tranquillità</b> per il tuo set di elettrodomestici. Una certezza per chi si affida ad AEG, il partner ideale nel mondo degli elettrodomestici.</span></div>
+    <div class="foot-r"><span><span class="badge-e" style="border-color:#888;color:#aaa">E</span> prodotto esclusivo &mdash; Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+</div><div class="sheet" style="--accent:#e2001a">
+  <div class="head">
+    <div class="h-title">Set <span>Gold</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/aeg_logo.png" alt="AEG" style="height:26px" onerror="this.outerHTML='<b style=\'font-size:20px;letter-spacing:.5px\'>AEG</b>'">
+    </div>
+  </div>
+  <div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HKB75453NB.jpg" alt="HKB75453NB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HKB75453NB</div>
+          <div class="ctype">Piano Gas on Glass FlameLight 75 cm</div>
+          <ul class="cspecs"><li>Indicatori a LED · Hob²Hood</li><li>Manopole StepPower (9 livelli)</li><li>Bruciatori Vertical Flame +20%</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NIK85M00AZ.jpg" alt="NIK85M00AZ" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NIK85M00AZ</div>
+          <div class="ctype">Piano Induzione SaphirMatt Serie 6000 Doppio Bridge 80 cm</div>
+          <ul class="cspecs"><li>5 zone cottura Windmill</li><li>Funzione Doppio Bridge · FlexiPower Management</li><li>Comandi Slider Touch · 9 livelli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 660,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HVB8453IB.jpg" alt="HVB8453IB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HVB8453IB</div>
+          <div class="ctype">Piano Gas su vetroceramica 80 cm — Serie 9000</div>
+          <ul class="cspecs"><li>4 zone cottura</li><li>Comandi SliderTouch</li><li>Hob²Hood</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 730,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NIR86T00FB.jpg" alt="NIR86T00FB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NIR86T00FB</div>
+          <div class="ctype">Piano Induzione Serie 6000 TotalFlex 80 cm</div>
+          <ul class="cspecs"><li>Funzione TotalFlex</li><li>PowerSlide</li><li>Hob²Hood</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 1.160,00</div>
+    </div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NBU5A20SK.jpg" alt="NBU5A20SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NBU5A20SK</div>
+          <div class="ctype">Forno Serie 5000 SurroundCook 60 cm</div>
+          <ul class="cspecs"><li>9 funzioni di cottura</li><li>Funzione Aqua Cleaning</li><li>Grill 1700 W</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NBU5A41SK.jpg" alt="NBU5A41SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NBU5A41SK</div>
+          <div class="ctype">Forno Serie 5000 SurroundCook 60 cm</div>
+          <ul class="cspecs"><li>9 funzioni · 45 ricette guidate</li><li>Grill 2300 W · Aqua Cleaning</li><li>Guide telescopiche a 1 livello</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 150,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NBU5P41SK.jpg" alt="NBU5P41SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NBU5P41SK</div>
+          <div class="ctype">Forno Serie 5000 SurroundCook pirolitico 60 cm</div>
+          <ul class="cspecs"><li>Pyroluxe PLUS (3 cicli di pirolisi)</li><li>9 funzioni di cottura</li><li>Guide telescopiche a 1 livello</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 260,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NG72IA21SK.jpg" alt="NG72IA21SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NG72IA21SK</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 7000</div>
+          <ul class="cspecs"><li>14 coperti · Classe A</li><li>42 dB(A) · AirDry</li><li>8 programmi · Wi-Fi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NG72IA20PK.jpg" alt="NG72IA20PK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NG72IA20PK</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 7000</div>
+          <ul class="cspecs"><li>14 coperti · Classe A</li><li>42 dB(A) · AirDry</li><li>8 programmi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 100,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NG82IX20TK.jpg" alt="NG82IX20TK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NG82IX20TK</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 8000</div>
+          <ul class="cspecs"><li>14 coperti · Classe A -10%</li><li>37 dB(A) · AirDry</li><li>8 programmi · Wi-Fi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 180,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/SCE818E8TS.jpg" alt="SCE818E8TS" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>SCE818E8TS</div>
+          <div class="ctype">Frigocongelatore combinato incasso 177 cm — Classe E</div>
+          <ul class="cspecs"><li>216 kWh/anno · classe silenziosità B</li><li>TwinTech Total No Frost · DynamicAir</li><li>FrostMatic · CoolMatic · GreenZone</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NSC8T751DS.jpg" alt="NSC8T751DS" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NSC8T751DS</div>
+          <div class="ctype">Frigocongelatore combinato da incasso 70 cm — Serie 8000</div>
+          <ul class="cspecs"><li>375 litri · Multispace CustomFlex</li><li>197 kWh/anno</li><li>TwinTech Total No Frost</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 500,00</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div>
+  </div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/NMB6G171SB.jpg" alt="NMB6G171SB" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">NMB6G171SB</div><div class="ctype">Microonde con grill da incasso 45 cm — 17 L</div></div>
+      <div class="tag-abs">&euro; 750,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/NMB6G261UB.jpg" alt="NMB6G261UB" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">NMB6G261UB</div><div class="ctype">Microonde con grill da incasso 45 cm — 26 L</div></div>
+      <div class="tag-abs">&euro; 900,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 3.750,00</span></div>
+    <div class="warranty"><img src="img/aeg_5anni.png" alt="Garanzia 5 anni"><span>Con AEG hai <b>5 anni di tranquillità</b> per il tuo set di elettrodomestici. Una certezza per chi si affida ad AEG, il partner ideale nel mondo degli elettrodomestici.</span></div>
+    <div class="foot-r"><span><span class="badge-e" style="border-color:#888;color:#aaa">E</span> prodotto esclusivo &mdash; Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+</div><div class="sheet" style="--accent:#e2001a">
+  <div class="head">
+    <div class="h-title">Set <span>Platinum</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/aeg_logo.png" alt="AEG" style="height:26px" onerror="this.outerHTML='<b style=\'font-size:20px;letter-spacing:.5px\'>AEG</b>'">
+    </div>
+  </div>
+  <div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/OIO64A00FB.jpg" alt="OIO64A00FB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">OIO64A00FB</div>
+          <div class="ctype">Piano Induzione Serie 5000 FlexiPower Management 60 cm</div>
+          <ul class="cspecs"><li>4 zone di cottura</li><li>Vetroceramica nera bisellata · Hob²Hood</li><li>Comandi Direct Touch Slider · 14 livelli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NIK85M00AZ.jpg" alt="NIK85M00AZ" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NIK85M00AZ</div>
+          <div class="ctype">Piano Induzione SaphirMatt Serie 6000 Doppio Bridge 80 cm</div>
+          <ul class="cspecs"><li>5 zone cottura Windmill</li><li>Funzione Doppio Bridge · FlexiPower Management</li><li>Comandi Slider Touch · 9 livelli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 700,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NCP84C01AZ.jpg" alt="NCP84C01AZ" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NCP84C01AZ</div>
+          <div class="ctype">Piano aspirante 83 cm Serie 8000</div>
+          <ul class="cspecs"><li>Cappa filtrante integrata</li><li>FlexiPower Management</li><li>Funzione Doppio Bridge</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 1.900,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NBU5A41SK.jpg" alt="NBU5A41SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NBU5A41SK</div>
+          <div class="ctype">Forno Serie 5000 SurroundCook 60 cm</div>
+          <ul class="cspecs"><li>9 funzioni · 45 ricette guidate</li><li>Grill 2300 W · Aqua Cleaning</li><li>Guide telescopiche a 1 livello</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NBR6P531SB.jpg" alt="NBR6P531SB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NBR6P531SB</div>
+          <div class="ctype">Forno vapore Serie 6000 SenseCook SteamCrisp pirolitico 60 cm</div>
+          <ul class="cspecs"><li>9 funzioni + cottura vapore 25%</li><li>Pirolitico Pyroluxe PLUS · Wi-Fi</li><li>Termosonda al cuore</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 360,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NBE7P731AT.jpg" alt="NBE7P731AT" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NBE7P731AT</div>
+          <div class="ctype">Forno Serie 7000 MealAssist pirolitico 60 cm</div>
+          <ul class="cspecs"><li>19 funzioni di cottura</li><li>91 ricette guidate</li><li>Wi-Fi · AI TasteAssist</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 680,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NG82IB10SK.jpg" alt="NG82IB10SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NG82IB10SK</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 8000</div>
+          <ul class="cspecs"><li>13 coperti · Classe B</li><li>38 dB(A) · AirDry</li><li>8 programmi · Wi-Fi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NG72IA21SK.jpg" alt="NG72IA21SK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NG72IA21SK</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 7000</div>
+          <ul class="cspecs"><li>14 coperti · Classe A</li><li>42 dB(A) · AirDry</li><li>8 programmi · Wi-Fi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 50,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NG82IX5TK.jpg" alt="NG82IX5TK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NG82IX5TK</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 8000</div>
+          <ul class="cspecs"><li>14 coperti · Classe A -10%</li><li>38 dB(A) · AirDry</li><li>8 programmi · Wi-Fi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 500,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/SCE818E8TS.jpg" alt="SCE818E8TS" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>SCE818E8TS</div>
+          <div class="ctype">Frigocongelatore combinato incasso 177 cm — Classe E</div>
+          <ul class="cspecs"><li>216 kWh/anno · classe silenziosità B</li><li>TwinTech Total No Frost · DynamicAir</li><li>FrostMatic · CoolMatic · GreenZone</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/NSC8T751DS.jpg" alt="NSC8T751DS" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">NSC8T751DS</div>
+          <div class="ctype">Frigocongelatore combinato da incasso 70 cm — Serie 8000</div>
+          <ul class="cspecs"><li>375 litri · Multispace CustomFlex</li><li>197 kWh/anno</li><li>TwinTech Total No Frost</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 500,00</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div>
+  </div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/NKO5N40K.jpg" alt="NKO5N40K" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>NKO5N40K</div><div class="ctype">Microonde con grill e ventilato Serie 5000 CombiAir 45 cm</div></div>
+      <div class="tag-abs">&euro; 1.060,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/NKK8N621B.jpg" alt="NKK8N621B" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">NKK8N621B</div><div class="ctype">Forno Serie 8000 MealAssist CombiQuick 45 cm</div></div>
+      <div class="tag-abs">&euro; 1.450,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 3.900,00</span></div>
+    <div class="warranty"><img src="img/aeg_5anni.png" alt="Garanzia 5 anni"><span>Con AEG hai <b>5 anni di tranquillità</b> per il tuo set di elettrodomestici. Una certezza per chi si affida ad AEG, il partner ideale nel mondo degli elettrodomestici.</span></div>
+    <div class="foot-r"><span><span class="badge-e" style="border-color:#888;color:#aaa">E</span> prodotto esclusivo &mdash; Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+</div>
+</body></html>

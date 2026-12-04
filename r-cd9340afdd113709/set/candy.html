@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta name="robots" content="noindex"><meta charset="UTF-8"><meta name="viewport" content="width=1170">
+<title>Set Candy Basic 2026</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+@page{size:A4 landscape;margin:0}
+body{font-family:'Inter',-apple-system,'Segoe UI',sans-serif;background:#fff;color:#1e1e1e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:1122px;height:793px;margin:22px auto;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.12);display:flex;flex-direction:column;overflow:hidden;page-break-after:always}
+@media print{.sheet{width:100%;height:100vh;margin:0;box-shadow:none}}
+.head{background:#fff;color:#1a1a1a;display:flex;align-items:center;gap:22px;padding:8px 34px;border-bottom:3px solid var(--accent)}
+.h-title{font-size:21px;font-weight:800}.h-title span{color:var(--accent)}
+.h-sub{font-size:11px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:#999}
+.h-logos{margin-left:auto;display:flex;align-items:center;gap:16px}
+.h-logos img{display:block}
+.h-logos .l-comma{height:17px;filter:brightness(0)}
+.h-logos .l-brand{height:26px}
+.h-logos .l-x{color:#d5d5d5;font-size:19px;font-weight:300}
+.cat-section{flex:1;display:flex;flex-direction:column}
+.cat-section:not(:last-of-type) .cat-grid>.cell:not(:first-child){border-bottom:1px solid #e0e0e0}
+.cat-grid{flex:1;display:grid;grid-template-columns:repeat(4,1fr)}
+.cell{display:flex;flex-direction:column;justify-content:center;padding:6px 11px 5px;background:#fff;overflow:hidden}
+.ctop{flex:0 0 auto;display:flex;gap:8px;align-items:flex-start;min-height:0}
+.cell.empty{background:#fff}
+.thumb{width:82px;height:82px;flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px}
+.thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.noimg{font-size:8px;color:#aaa;text-align:center;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+.cbody{flex:1;min-width:0}
+.cmodel{font-size:11px;font-weight:800;color:#1a1a1a;word-break:break-all}
+.badge-e{display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;border:1.5px solid var(--accent);color:var(--accent);border-radius:50%;font-size:8px;font-weight:900;line-height:1;margin-right:3px;vertical-align:1px}
+.ctype{font-size:8.5px;color:#666;font-weight:600;margin:1px 0 3px;line-height:1.25}
+.cspecs{list-style:none;font-size:8.5px;line-height:1.38;color:#333}
+.cspecs li{position:relative;padding-left:8px;margin-bottom:1px}
+.cspecs li::before{content:'';position:absolute;left:0;top:4px;width:3px;height:3px;border-radius:50%;background:var(--accent)}
+.tag-plus{margin:2px 0 0 90px;font-size:11.5px;font-weight:900;color:var(--accent)}
+.tag-abs{font-size:12px;font-weight:900;color:#1a1a1a;white-space:nowrap}
+.opt-strip{display:flex;align-items:center;gap:16px;background:#fff;padding:6px 34px;border-top:1px solid #e0e0e0}
+.opt-lbl{font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:#bbb;line-height:1.2;flex-shrink:0}
+.mcell{display:flex;align-items:center;gap:10px;flex:1}
+.mthumb{width:60px;height:60px;flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:3px}
+.mthumb img{max-width:100%;max-height:100%;object-fit:contain}
+.mthumb .noimg{font-size:7px}
+.foot{background:#fff;border-top:3px solid var(--accent);display:flex;align-items:center;gap:20px;padding:8px 34px}
+.set-ribbon{display:flex;align-items:center;gap:12px;background:var(--accent);padding:6px 16px;border-radius:4px}
+.set-ribbon .rl{font-size:8.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.85);line-height:1.1;max-width:60px}
+.set-ribbon .rp{font-size:23px;font-weight:900;color:#fff}
+.warranty{display:flex;align-items:center;gap:12px;color:#555;font-size:8.5px;line-height:1.4;max-width:350px}
+.warranty img{height:50px;width:auto;flex-shrink:0}
+.warranty b{color:#1a1a1a}
+.foot-r{margin-left:auto;text-align:right;color:#999;font-size:8.5px;line-height:1.5}
+.cvr{justify-content:center;align-items:center;position:relative;border-top:8px solid var(--accent);border-bottom:8px solid var(--accent)}
+.cvr-box{display:flex;flex-direction:column;align-items:center;gap:2px}
+.cvr-logos{display:flex;align-items:center;gap:34px;margin-bottom:26px}
+.cvr-logos .cvr-comma{height:44px;filter:brightness(0)}
+.cvr-logos .cvr-x{color:#d5d5d5;font-size:40px;font-weight:200}
+.cvr-title{font-size:30px;font-weight:900;letter-spacing:-.3px}
+.cvr-sub{font-size:12px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:#999;margin-top:6px}
+.cvr-date{position:absolute;right:34px;bottom:20px;font-size:8.5px;font-weight:700;color:#999}
+.cvr-foot{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:8.5px;color:#aaa}
+.cat-section.opt{flex:0 0 auto;border-bottom:none}
+.cat-section.opt .cell:first-child{border-right:1px solid rgba(0,0,0,.12);background:#f4f4f4}
+
+.note-pill{font-size:9px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#fff;background:var(--accent);padding:4px 10px;border-radius:3px}
+/* corpo pagina: griglia prodotti + rail omaggi a destra */
+.body-row{flex:1;display:flex;min-height:0}
+.cats{flex:1;display:flex;flex-direction:column;min-width:0}
+.gift-rail{width:218px;flex-shrink:0;border-left:1px solid #e0e0e0;padding:10px 16px 8px;
+  display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.gift-lbl{font-size:9px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:#bbb}
+.gifts{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;width:100%}
+.gift{display:flex;flex-direction:column;align-items:center;gap:3px}
+.gift img{max-width:150px;max-height:118px;object-fit:contain}
+.gift-name{font-size:9.5px;font-weight:800;line-height:1.25;color:#1a1a1a}
+.gift-val{font-size:15px;font-weight:900;color:var(--accent);line-height:1}
+.gift-val small{font-size:8.5px;font-weight:700;color:#888;display:block;margin-bottom:1px;letter-spacing:1px;text-transform:uppercase}
+.gdot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3fae4e;margin-right:4px;vertical-align:-1px}
+.rdot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#d6402f;margin-right:4px;vertical-align:-1px}
+.gift-reg{font-size:8px;font-weight:800;color:#d6402f;line-height:1.3;max-width:186px}
+.leg-reg{font-size:8.5px;color:#555}
+.gift-imm{font-size:8px;font-weight:800;color:#2e7d3a;line-height:1.3;max-width:186px}
+.leg-imm{font-size:8.5px;color:#555}
+.gift-note{font-size:7.5px;line-height:1.35;color:#777;max-width:186px}
+.gift+.gift{border-top:1px solid #ededed;padding-top:12px;width:100%}
+/* disclaimer su tutte le pagine */
+.disclaimer{text-align:center;font-size:6.2px;line-height:1.4;color:#b3b3b3;font-style:italic;
+  padding:3px 34px 5px;flex-shrink:0}
+.sheet{position:relative}
+.cvr .disclaimer{position:absolute;left:0;right:0;bottom:5px}
+.cvr .cvr-foot{bottom:34px}
+.cvr .cvr-date{bottom:32px}
+/* codici lunghi: niente spezzatura a meta parola */
+.cmodel{word-break:normal;overflow-wrap:break-word}
+</style></head><body>
+<div class="sheet cvr" style="--accent:#414047">
+  <div class="cvr-box">
+    <div class="cvr-logos">
+      <img class="cvr-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="cvr-x">|</span>
+      <img class="cvr-brand" src="img/candy_logo.png" alt="Candy" style="height:34px" onerror="this.outerHTML='<b style=\'font-size:44px\'>Candy</b>'">
+    </div>
+  </div>
+  <div class="cvr-foot">COMMA SRL &mdash; Via Marcantonio Colonna 3/A, 88100 Catanzaro Lido &mdash; Tel. 0961 360003 &mdash; www.commasrl.eu</div>
+  <div class="cvr-date">Aggiornato al 30/09/2026</div>
+<div class="disclaimer">I prezzi esposti potrebbero subire variazioni o modifiche dovute alle case costruttrici. Le informazioni contenute in questo catalogo possono contenere inesattezze tecniche, omissioni o errori tipografici. I dati sono a titolo indicativo e si propongono come ausilio per la scelta dei prodotti che godono di una propria scheda tecnica dedicata. Si declina ogni responsabilit&agrave;.</div></div><div class="sheet" style="--accent:#414047">
+  <div class="head">
+    <div class="h-title">Set <span>Silver</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/candy_logo.png" alt="Candy" style="height:16px" onerror="this.outerHTML='<b style=\'font-size:20px\'>Candy</b>'">
+    </div>
+  </div>
+  <div class="body-row"><div class="cats"><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CHW74WX.jpg" alt="CHW74WX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CHW74WX</div>
+          <div class="ctype">Piano gas 75 cm acciaio</div>
+          <ul class="cspecs"><li>5 bruciatori - centrale doppia corona 4 kW</li><li>3 griglie smaltate lavabili in lavastoviglie</li><li>Potenza totale 12,5 kW</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CVG6B.jpg" alt="CVG6B" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CVG6B</div>
+          <div class="ctype">Piano gas 60 cm in vetro nero</div>
+          <ul class="cspecs"><li>4 bruciatori - doppia corona 4 kW</li><li>2 griglie in ghisa lavabili in lavastoviglie</li><li>Potenza totale 9,45 kW</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 60,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CVG74WTB.jpg" alt="CVG74WTB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CVG74WTB</div>
+          <div class="ctype">Piano gas 75 cm in vetro nero</div>
+          <ul class="cspecs"><li>5 bruciatori - doppia corona 4 kW</li><li>3 griglie in ghisa lavabili in lavastoviglie</li><li>Potenza totale 12,65 kW</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 200,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/FMCIDCN602-CA.jpg" alt="FMCIDCN602/CA" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">FMCIDCN602/CA</div>
+          <div class="ctype">Forno elettrico ventilato 60 cm</div>
+          <ul class="cspecs"><li>65 L - Classe A+ - 8 funzioni</li><li>Tre manopole - ventilazione tangenziale</li><li>Statico + vapore - 30-260 C</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/FIDC-X602-CA.jpg" alt="FIDC X602/CA" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">FIDC X602/CA</div>
+          <div class="ctype">Forno elettrico ventilato 60 cm</div>
+          <ul class="cspecs"><li>65 L - Classe A+ - 8 funzioni</li><li>Tre manopole - ventilazione tangenziale</li><li>Statico + vapore - 30-260 C</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 20,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/FIDCPN615L.jpg" alt="FIDCPN615L" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">FIDCPN615L</div>
+          <div class="ctype">Forno elettrico ventilato 60 cm - LED display con timer</div>
+          <ul class="cspecs"><li>70 L - Classe A+ - 8 funzioni</li><li>Ventilazione radiale - 40-240 C</li><li>Manopole Push/Pull - vetro nero</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 50,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CI3E7L0W2.jpg" alt="CI3E7L0W2" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CI3E7L0W2</div>
+          <div class="ctype">Lavastoviglie a scomparsa totale 60 cm</div>
+          <ul class="cspecs"><li>13 coperti - Classe E - 47 dB</li><li>BLDC Inverter - Wi-Fi &amp; Bluetooth App hOn</li><li>5 programmi - cerniere Fulcro Variabile</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CS6E7F1A.jpg" alt="CS6E7F1A" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CS6E7F1A</div>
+          <div class="ctype">Lavastoviglie Sliding 60 cm a scomparsa totale</div>
+          <ul class="cspecs"><li>16 coperti - Classe E - 47 dB</li><li>Inverter - terzo livello - Wi-Fi App hOn</li><li>8 programmi - cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 230,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CI4C6F0PA.jpg" alt="CI4C6F0PA" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CI4C6F0PA</div>
+          <div class="ctype">Lavastoviglie a scomparsa totale 60 cm</div>
+          <ul class="cspecs"><li>15 coperti - Classe C - 44 dB</li><li>Inverter - terzo livello - Wi-Fi App hOn</li><li>8 programmi - cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 300,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CNBQL3518EV.jpg" alt="CNBQL3518EV" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CNBQL3518EV</div>
+          <div class="ctype">Frigocongelatore combinato Low Frost 177x55 cm</div>
+          <ul class="cspecs"><li>Classe E - 268 L totali</li><li>Low Frost Direct Cooling - Air Fan</li><li>35 dB - cerniere scorrevoli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CNBQT3518E.jpg" alt="CNBQT3518E" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CNBQT3518E</div>
+          <div class="ctype">Frigocongelatore combinato Total No Frost 177x55 cm</div>
+          <ul class="cspecs"><li>Classe E - 251 L totali</li><li>Total No Frost - CircleFresh - Inverter</li><li>35 dB - cerniere scorrevoli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 100,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CNBQT3719EW.jpg" alt="CNBQT3719EW" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CNBQT3719EW</div>
+          <div class="ctype">Frigocongelatore combinato Total No Frost 193x70 cm</div>
+          <ul class="cspecs"><li>Classe E - 382 L totali</li><li>Total No Frost - Wi-Fi App hOn - Inverter</li><li>33 dB - cerniere scorrevoli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 280,00</div>
+    </div><div class="cell empty"></div></div>
+  </div></div></div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/MIG1730MX.jpg" alt="MIG1730MX" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">MIG1730MX</div><div class="ctype">Microonde con grill 38 cm - inox</div></div>
+      <div class="tag-abs">&euro; 160,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/CA38FL7NWBXG.jpg" alt="CA38FL7NWBXG" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">CA38FL7NWBXG</div><div class="ctype">Microonde con grill 38 cm - inox</div></div>
+      <div class="tag-abs">&euro; 280,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 1.650,00</span></div>
+    
+    <div class="foot-r"><span>Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+  <div class="disclaimer">I prezzi esposti potrebbero subire variazioni o modifiche dovute alle case costruttrici. Le informazioni contenute in questo catalogo possono contenere inesattezze tecniche, omissioni o errori tipografici. I dati sono a titolo indicativo e si propongono come ausilio per la scelta dei prodotti che godono di una propria scheda tecnica dedicata. Si declina ogni responsabilit&agrave;.</div>
+</div><div class="sheet" style="--accent:#414047">
+  <div class="head">
+    <div class="h-title">Set <span>Gold</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/candy_logo.png" alt="Candy" style="height:16px" onerror="this.outerHTML='<b style=\'font-size:20px\'>Candy</b>'">
+    </div>
+  </div>
+  <div class="body-row"><div class="cats"><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CHW74WX.jpg" alt="CHW74WX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CHW74WX</div>
+          <div class="ctype">Piano gas 75 cm acciaio</div>
+          <ul class="cspecs"><li>5 bruciatori - centrale doppia corona 4 kW</li><li>3 griglie smaltate lavabili in lavastoviglie</li><li>Potenza totale 12,5 kW</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CI642MCBB.jpg" alt="CI642MCBB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CI642MCBB</div>
+          <div class="ctype">Piano induzione 60 cm - multislider</div>
+          <ul class="cspecs"><li>4 zone - riconoscimento pentola</li><li>Booster 4 livelli - Power Management</li><li>Vetroceramica a filo - Led rossi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 90,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CIES55MCTT.jpg" alt="CIES55MCTT" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CIES55MCTT</div>
+          <div class="ctype">Piano induzione 80 cm - multislider</div>
+          <ul class="cspecs"><li>5 zone - 1 Link Power Zone</li><li>Booster 5 livelli - Power Management</li><li>Installazione a filo - mantenimento in caldo</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 400,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CA6N3T1HTB.jpg" alt="CA6N3T1HTB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CA6N3T1HTB</div>
+          <div class="ctype">Forno elettrico ventilato 60 cm</div>
+          <ul class="cspecs"><li>78 L - Classe A+ - 9 funzioni</li><li>Aquactiva - ventilazione radiale</li><li>LED display con timer</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CA6N5B3EYTX.jpg" alt="CA6N5B3EYTX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CA6N5B3EYTX</div>
+          <div class="ctype">Forno multifunzione vapore pirolitico 60 cm</div>
+          <ul class="cspecs"><li>78 L - Classe A++ - 12 funzioni</li><li>Easy Steam 200 ml - pirolisi + Aquactiva</li><li>Wi-Fi App hOn - LED display</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 200,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CA6P5G3HTX.jpg" alt="CA6P5G3HTX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CA6P5G3HTX</div>
+          <div class="ctype">Forno multifunzione 60 cm Premium LCD</div>
+          <ul class="cspecs"><li>78 L - Classe A++ - 16 funzioni</li><li>Wi-Fi App hOn - AirFry - Aquactiva</li><li>Guide telescopiche - comandi touch LCD</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 280,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CS4E7LOW.jpg" alt="CS4E7LOW" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CS4E7LOW</div>
+          <div class="ctype">Lavastoviglie Sliding 60 cm a scomparsa totale</div>
+          <ul class="cspecs"><li>14 coperti - Classe E - 47 dB</li><li>Motore Inverter - Wi-Fi &amp; Bluetooth App hOn</li><li>5 programmi - cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CS6E7F1A.jpg" alt="CS6E7F1A" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CS6E7F1A</div>
+          <div class="ctype">Lavastoviglie Sliding 60 cm a scomparsa totale</div>
+          <ul class="cspecs"><li>16 coperti - Classe E - 47 dB</li><li>Inverter - terzo livello - Wi-Fi App hOn</li><li>8 programmi - cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 30,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CS6B0S3PSA.jpg" alt="CS6B0S3PSA" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CS6B0S3PSA</div>
+          <div class="ctype">Lavastoviglie Sliding 60 cm a scomparsa totale</div>
+          <ul class="cspecs"><li>16 coperti - Classe B - 40 dB</li><li>Inverter - Wi-Fi &amp; Bluetooth App hOn</li><li>10 programmi - Power Wash - apertura automatica</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 200,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CNBQT3518E.jpg" alt="CNBQT3518E" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CNBQT3518E</div>
+          <div class="ctype">Frigocongelatore combinato Total No Frost 177x55 cm</div>
+          <ul class="cspecs"><li>Classe E - 251 L totali</li><li>Total No Frost - CircleFresh - Inverter</li><li>35 dB - cerniere scorrevoli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CNBQT3719EW.jpg" alt="CNBQT3719EW" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CNBQT3719EW</div>
+          <div class="ctype">Frigocongelatore combinato Total No Frost 193x70 cm</div>
+          <ul class="cspecs"><li>Classe E - 382 L totali</li><li>Total No Frost - Wi-Fi App hOn - Inverter</li><li>33 dB - cerniere scorrevoli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 180,00</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div>
+  </div></div></div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/MIG1730MX.jpg" alt="MIG1730MX" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">MIG1730MX</div><div class="ctype">Microonde con grill 38 cm - inox</div></div>
+      <div class="tag-abs">&euro; 160,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/CA38FL7NWBXG.jpg" alt="CA38FL7NWBXG" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">CA38FL7NWBXG</div><div class="ctype">Microonde con grill 38 cm - inox</div></div>
+      <div class="tag-abs">&euro; 280,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 2.150,00</span></div>
+    
+    <div class="foot-r"><span>Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+  <div class="disclaimer">I prezzi esposti potrebbero subire variazioni o modifiche dovute alle case costruttrici. Le informazioni contenute in questo catalogo possono contenere inesattezze tecniche, omissioni o errori tipografici. I dati sono a titolo indicativo e si propongono come ausilio per la scelta dei prodotti che godono di una propria scheda tecnica dedicata. Si declina ogni responsabilit&agrave;.</div>
+</div><div class="sheet" style="--accent:#414047">
+  <div class="head">
+    <div class="h-title">Set <span>Platinum</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/candy_logo.png" alt="Candy" style="height:16px" onerror="this.outerHTML='<b style=\'font-size:20px\'>Candy</b>'">
+    </div>
+  </div>
+  <div class="body-row"><div class="cats"><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CTP643C-YEP.jpg" alt="CTP643C/YEP" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CTP643C/YEP</div>
+          <div class="ctype">Piano induzione 60 cm - interfaccia slider centrale</div>
+          <ul class="cspecs"><li>4 zone - 1 Link Power Zone</li><li>Power Management - Booster 4 livelli</li><li>Installazione a filo - 7,4 kW</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CIFS85MCTT.jpg" alt="CIFS85MCTT" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CIFS85MCTT</div>
+          <div class="ctype">Piano induzione 80 cm - multislider</div>
+          <ul class="cspecs"><li>5 zone - 2 Link Power Zone</li><li>Booster 5 livelli - Power Management</li><li>Installazione a filo Easy Clip - 7,4 kW</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 300,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CIFS954MCTT.jpg" alt="CIFS954MCTT" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CIFS954MCTT</div>
+          <div class="ctype">Piano induzione 90 cm - multislider</div>
+          <ul class="cspecs"><li>5 zone - 2 Zone Link Power</li><li>Booster 5 livelli - Power Management</li><li>Vetroceramica a filo - Led rossi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 450,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CA6N5B3EYTX.jpg" alt="CA6N5B3EYTX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CA6N5B3EYTX</div>
+          <div class="ctype">Forno multifunzione vapore pirolitico 60 cm</div>
+          <ul class="cspecs"><li>78 L - Classe A++ - 12 funzioni</li><li>Easy Steam 200 ml - pirolisi + Aquactiva</li><li>Wi-Fi App hOn - LED display</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CA6P5G3HTX.jpg" alt="CA6P5G3HTX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CA6P5G3HTX</div>
+          <div class="ctype">Forno multifunzione 60 cm Premium LCD</div>
+          <ul class="cspecs"><li>78 L - Classe A++ - 16 funzioni</li><li>Wi-Fi App hOn - AirFry - Aquactiva</li><li>Guide telescopiche - comandi touch LCD</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 80,00</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CS6B0S3PSA.jpg" alt="CS6B0S3PSA" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CS6B0S3PSA</div>
+          <div class="ctype">Lavastoviglie Sliding 60 cm a scomparsa totale</div>
+          <ul class="cspecs"><li>16 coperti - Classe B - 40 dB</li><li>Inverter - Wi-Fi &amp; Bluetooth App hOn</li><li>10 programmi - Power Wash - apertura automatica</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CI6C2F1PMA.jpg" alt="CI6C2F1PMA" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CI6C2F1PMA</div>
+          <div class="ctype">Lavastoviglie a scomparsa totale 60 cm</div>
+          <ul class="cspecs"><li>16 coperti - Classe C - 42 dB</li><li>Inverter - Wi-Fi &amp; Bluetooth App hOn</li><li>Power Wash - apertura automatica porta</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 10,00</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CNBQT3518E.jpg" alt="CNBQT3518E" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CNBQT3518E</div>
+          <div class="ctype">Frigocongelatore combinato Total No Frost 177x55 cm</div>
+          <ul class="cspecs"><li>Classe E - 251 L totali</li><li>Total No Frost - CircleFresh - Inverter</li><li>35 dB - cerniere scorrevoli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CNBQT3719EW.jpg" alt="CNBQT3719EW" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CNBQT3719EW</div>
+          <div class="ctype">Frigocongelatore combinato Total No Frost 193x70 cm</div>
+          <ul class="cspecs"><li>Classe E - 382 L totali</li><li>Total No Frost - Wi-Fi App hOn - Inverter</li><li>33 dB - cerniere scorrevoli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 180,00</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div>
+  </div></div></div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/CA38FL7NWBXG.jpg" alt="CA38FL7NWBXG" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">CA38FL7NWBXG</div><div class="ctype">Microonde con grill 38 cm - inox</div></div>
+      <div class="tag-abs">&euro; 280,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/CA38MWN7NW.jpg" alt="CA38MWN7NW" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">CA38MWN7NW</div><div class="ctype">Microonde con grill 38 cm Full Touch - bianco</div></div>
+      <div class="tag-abs">&euro; 740,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 2.500,00</span></div>
+    
+    <div class="foot-r"><span>Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+  <div class="disclaimer">I prezzi esposti potrebbero subire variazioni o modifiche dovute alle case costruttrici. Le informazioni contenute in questo catalogo possono contenere inesattezze tecniche, omissioni o errori tipografici. I dati sono a titolo indicativo e si propongono come ausilio per la scelta dei prodotti che godono di una propria scheda tecnica dedicata. Si declina ogni responsabilit&agrave;.</div>
+</div><div class="sheet" style="--accent:#414047">
+  <div class="head">
+    <div class="h-title">Set <span>Tris</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/candy_logo.png" alt="Candy" style="height:16px" onerror="this.outerHTML='<b style=\'font-size:20px\'>Candy</b>'">
+    </div>
+  </div>
+  <div class="body-row"><div class="cats"><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CHW6LB.jpg" alt="CHW6LB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CHW6LB</div>
+          <div class="ctype">Piano gas 60 cm acciaio</div>
+          <ul class="cspecs"><li>4 bruciatori - 7,2 kW totali</li><li>2 griglie smaltate lavabili in lavastoviglie</li><li>Alimentazione metano G20 - kit G30</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CHW74WX.jpg" alt="CHW74WX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CHW74WX</div>
+          <div class="ctype">Piano gas 75 cm acciaio</div>
+          <ul class="cspecs"><li>5 bruciatori - centrale doppia corona 4 kW</li><li>3 griglie smaltate lavabili in lavastoviglie</li><li>Potenza totale 12,5 kW</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 100,00</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/FIDCN100.jpg" alt="FIDCN100" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">FIDCN100</div>
+          <div class="ctype">Forno elettrico statico 60 cm - linea Idea</div>
+          <ul class="cspecs"><li>70 L - Classe A - 4 funzioni</li><li>Comandi meccanici a due manopole</li><li>Doppio vetro porta - nero</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/FIDC-X602-CA.jpg" alt="FIDC X602/CA" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">FIDC X602/CA</div>
+          <div class="ctype">Forno elettrico ventilato 60 cm</div>
+          <ul class="cspecs"><li>65 L - Classe A+ - 8 funzioni</li><li>Tre manopole - ventilazione tangenziale</li><li>Statico + vapore - 30-260 C</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 120,00</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CFBD2450-2E.jpg" alt="CFBD2450/2E" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CFBD2450/2E</div>
+          <div class="ctype">Frigorifero doppia porta statico 145 cm</div>
+          <ul class="cspecs"><li>205 L totali (169 + 36)</li><li>Classe E - 39 dB</li><li>Controllo meccanico - Power Led</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CNBQL3518EV.jpg" alt="CNBQL3518EV" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">CNBQL3518EV</div>
+          <div class="ctype">Frigocongelatore combinato Low Frost 177x55 cm</div>
+          <ul class="cspecs"><li>Classe E - 268 L totali</li><li>Low Frost Direct Cooling - Air Fan</li><li>35 dB - cerniere scorrevoli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 300,00</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div>
+  </div></div></div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/MIG1730MX.jpg" alt="MIG1730MX" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">MIG1730MX</div><div class="ctype">Microonde con grill 38 cm - inox</div></div>
+      <div class="tag-abs">&euro; 160,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/CA38FL7NWBXG.jpg" alt="CA38FL7NWBXG" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">CA38FL7NWBXG</div><div class="ctype">Microonde con grill 38 cm - inox</div></div>
+      <div class="tag-abs">&euro; 280,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 700,00</span></div>
+    
+    <div class="foot-r"><span>Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+  <div class="disclaimer">I prezzi esposti potrebbero subire variazioni o modifiche dovute alle case costruttrici. Le informazioni contenute in questo catalogo possono contenere inesattezze tecniche, omissioni o errori tipografici. I dati sono a titolo indicativo e si propongono come ausilio per la scelta dei prodotti che godono di una propria scheda tecnica dedicata. Si declina ogni responsabilit&agrave;.</div>
+</div>
+</body></html>

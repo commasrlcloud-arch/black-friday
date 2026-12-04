@@ -3,3 +3,5 @@
 !.gitignore
 !r-cd9340afdd113709/
 !r-cd9340afdd113709/*.pdf
+!r-cd9340afdd113709/set/
+!r-cd9340afdd113709/set/**

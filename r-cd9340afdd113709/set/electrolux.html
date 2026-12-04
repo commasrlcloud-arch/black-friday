@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta name="robots" content="noindex"><meta charset="UTF-8"><meta name="viewport" content="width=1170">
+<title>Set Electrolux 2026</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+@page{size:A4 landscape;margin:0}
+body{font-family:'Inter',-apple-system,'Segoe UI',sans-serif;background:#fff;color:#1e1e1e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:1122px;height:793px;margin:22px auto;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.12);display:flex;flex-direction:column;overflow:hidden;page-break-after:always}
+@media print{.sheet{width:100%;height:100vh;margin:0;box-shadow:none}}
+.head{background:#fff;color:#1a1a1a;display:flex;align-items:center;gap:22px;padding:8px 34px;border-bottom:3px solid var(--accent)}
+.h-title{font-size:21px;font-weight:800}.h-title span{color:var(--accent)}
+.h-sub{font-size:11px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:#999}
+.h-logos{margin-left:auto;display:flex;align-items:center;gap:16px}
+.h-logos img{display:block}
+.h-logos .l-comma{height:17px;filter:brightness(0)}
+.h-logos .l-brand{height:26px}
+.h-logos .l-x{color:#d5d5d5;font-size:19px;font-weight:300}
+.cat-section{flex:1;display:flex;flex-direction:column}
+.cat-section:not(:last-of-type) .cat-grid>.cell:not(:first-child){border-bottom:1px solid #e0e0e0}
+.cat-grid{flex:1;display:grid;grid-template-columns:repeat(4,1fr)}
+.cell{display:flex;flex-direction:column;justify-content:center;padding:6px 11px 5px;background:#fff;overflow:hidden}
+.ctop{flex:0 0 auto;display:flex;gap:8px;align-items:flex-start;min-height:0}
+.cell.empty{background:#fff}
+.thumb{width:82px;height:82px;flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px}
+.thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.noimg{font-size:8px;color:#aaa;text-align:center;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+.cbody{flex:1;min-width:0}
+.cmodel{font-size:11px;font-weight:800;color:#1a1a1a;word-break:break-all}
+.badge-e{display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;border:1.5px solid var(--accent);color:var(--accent);border-radius:50%;font-size:8px;font-weight:900;line-height:1;margin-right:3px;vertical-align:1px}
+.ctype{font-size:8.5px;color:#666;font-weight:600;margin:1px 0 3px;line-height:1.25}
+.cspecs{list-style:none;font-size:8.5px;line-height:1.38;color:#333}
+.cspecs li{position:relative;padding-left:8px;margin-bottom:1px}
+.cspecs li::before{content:'';position:absolute;left:0;top:4px;width:3px;height:3px;border-radius:50%;background:var(--accent)}
+.tag-plus{margin:2px 0 0 90px;font-size:11.5px;font-weight:900;color:var(--accent)}
+.tag-abs{font-size:12px;font-weight:900;color:#1a1a1a;white-space:nowrap}
+.opt-strip{display:flex;align-items:center;gap:16px;background:#fff;padding:6px 34px;border-top:1px solid #e0e0e0}
+.opt-lbl{font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:#bbb;line-height:1.2;flex-shrink:0}
+.mcell{display:flex;align-items:center;gap:10px;flex:1}
+.mthumb{width:60px;height:60px;flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:3px}
+.mthumb img{max-width:100%;max-height:100%;object-fit:contain}
+.mthumb .noimg{font-size:7px}
+.foot{background:#fff;border-top:3px solid var(--accent);display:flex;align-items:center;gap:20px;padding:8px 34px}
+.set-ribbon{display:flex;align-items:center;gap:12px;background:var(--accent);padding:6px 16px;border-radius:4px}
+.set-ribbon .rl{font-size:8.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.85);line-height:1.1;max-width:60px}
+.set-ribbon .rp{font-size:23px;font-weight:900;color:#fff}
+.warranty{display:flex;align-items:center;gap:12px;color:#555;font-size:8.5px;line-height:1.4;max-width:350px}
+.warranty img{height:50px;width:auto;flex-shrink:0}
+.warranty b{color:#1a1a1a}
+.foot-r{margin-left:auto;text-align:right;color:#999;font-size:8.5px;line-height:1.5}
+.cvr{justify-content:center;align-items:center;position:relative;border-top:8px solid var(--accent);border-bottom:8px solid var(--accent)}
+.cvr-box{display:flex;flex-direction:column;align-items:center;gap:2px}
+.cvr-logos{display:flex;align-items:center;gap:34px;margin-bottom:26px}
+.cvr-logos .cvr-comma{height:44px;filter:brightness(0)}
+.cvr-logos .cvr-x{color:#d5d5d5;font-size:40px;font-weight:200}
+.cvr-title{font-size:30px;font-weight:900;letter-spacing:-.3px}
+.cvr-sub{font-size:12px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:#999;margin-top:6px}
+.cvr-date{position:absolute;right:34px;bottom:20px;font-size:8.5px;font-weight:700;color:#999}
+.cvr-foot{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:8.5px;color:#aaa}
+.cat-section.opt{flex:0 0 auto;border-bottom:none}
+.cat-section.opt .cell:first-child{border-right:1px solid rgba(0,0,0,.12);background:#f4f4f4}
+</style></head><body>
+<div class="sheet cvr" style="--accent:#1a3a6b">
+  <div class="cvr-box">
+    <div class="cvr-logos">
+      <img class="cvr-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="cvr-x">|</span>
+      <img class="cvr-brand" src="img/electrolux_logo.png" alt="Electrolux" style="height:68px" onerror="this.outerHTML='<b style=\'font-size:44px\'>Electrolux</b>'">
+    </div>
+  </div>
+  <div class="cvr-foot">COMMA SRL &mdash; Via Marcantonio Colonna 3/A, 88100 Catanzaro Lido &mdash; Tel. 0961 360003 &mdash; www.commasrl.eu</div>
+  <div class="cvr-date">Aggiornato al 30/09/2026</div>
+</div><div class="sheet" style="--accent:#1a3a6b">
+  <div class="head">
+    <div class="h-title">Set <span>Silver</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/electrolux_logo.png" alt="Electrolux" style="height:26px" onerror="this.outerHTML='<b style=\'font-size:20px;letter-spacing:.5px\'>Electrolux</b>'">
+    </div>
+  </div>
+  <div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/PX750UV.jpg" alt="PX750UV" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">PX750UV</div>
+          <div class="ctype">Piano Gas Soft 75 cm</div>
+          <ul class="cspecs"><li>5 fuochi gas</li><li>Bruciatore Wok multicorona · Fiamma Pura</li><li>Griglie speciali estetica nera</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KGS9536SX.jpg" alt="KGS9536SX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KGS9536SX</div>
+          <div class="ctype">Piano Gas Slim Profile 90 cm</div>
+          <ul class="cspecs"><li>Profilo 8 mm</li><li>Bruciatori SpeedBurner +20%</li><li>Bruciatore Wok multicorona</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 230,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CIL61443C.jpg" alt="CIL61443C" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>CIL61443C</div>
+          <div class="ctype">Piano Induzione EasyCollection 60 cm</div>
+          <ul class="cspecs"><li>4 zone Windmill · Hob²Hood</li><li>Indicatore digitale potenza</li><li>Comandi Slider Touch · 14 livelli</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 140,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CIV83443CT.jpg" alt="CIV83443CT" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>CIV83443CT</div>
+          <div class="ctype">Piano Induzione 80 cm — Serie 600</div>
+          <ul class="cspecs"><li>4 zone cottura</li><li>Funzione Bridge</li><li>Comandi SliderTouch</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 540,00</div>
+    </div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KOHHH045X.jpg" alt="KOHHH045X" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KOHHH045X</div>
+          <div class="ctype">Forno 300 Multifunzione 60 cm</div>
+          <ul class="cspecs"><li>7 funzioni di cottura</li><li>Grill 1700 W</li><li>Pulizia Aqua Cleaning</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KODGS64TX.jpg" alt="KODGS64TX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KODGS64TX</div>
+          <div class="ctype">Forno Serie 500 SteamBake 60 cm</div>
+          <ul class="cspecs"><li>9 funzioni di cottura</li><li>Cottura con SteamBake (aggiunta vapore)</li><li>Pulizia Aqua Cleaning</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 150,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KOCGS70TX.jpg" alt="KOCGS70TX" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KOCGS70TX</div>
+          <div class="ctype">Forno SteamCrisp 60 cm</div>
+          <ul class="cspecs"><li>8 funzioni di cottura</li><li>Cottura a vapore · 25% vapore</li><li>Pulizia Acqua Cleaning</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 370,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KL52E100S.jpg" alt="KL52E100S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KL52E100S</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 500</div>
+          <ul class="cspecs"><li>13 coperti · Classe E</li><li>47 dB(A)</li><li>AirDry · vasca inox</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KL62B201S.jpg" alt="KL62B201S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KL62B201S</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 600</div>
+          <ul class="cspecs"><li>14 coperti · Classe B</li><li>44 dB(A) · classe emissione B</li><li>AirDry · vasca inox</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 260,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KL72A201S.jpg" alt="KL72A201S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KL72A201S</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 700</div>
+          <ul class="cspecs"><li>14 coperti · Classe A</li><li>42 dB(A) · Wi-Fi</li><li>AirDry · Vasca XXL inox</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 340,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KNA6LE18S.jpg" alt="KNA6LE18S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KNA6LE18S</div>
+          <div class="ctype">Frigocongelatore combinato incasso 177 cm — Serie 600</div>
+          <ul class="cspecs"><li>Classe E · 219 kWh/anno</li><li>Low Frost · AI CoolAssist</li><li>34 dB(A) · classe silenziosità B</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/LNA7NE18S.jpg" alt="LNA7NE18S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">LNA7NE18S</div>
+          <div class="ctype">Frigocongelatore combinato da incasso 177 cm — Serie 700</div>
+          <ul class="cspecs"><li>Classe E · 216 kWh/anno</li><li>257 litri totali</li><li>TwinTech Total No Frost</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 100,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KNA7TE75S.jpg" alt="KNA7TE75S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KNA7TE75S</div>
+          <div class="ctype">Frigocongelatore combinato incasso 70 cm — Serie 700 MaxiSpace</div>
+          <ul class="cspecs"><li>Classe E · 247 kWh/anno</li><li>TwinTech Total No Frost · AI CoolAssist</li><li>35 dB(A) · classe silenziosità B</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 550,00</div>
+    </div><div class="cell empty"></div></div>
+  </div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/MO318GXE.jpg" alt="MO318GXE" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">MO318GXE</div><div class="ctype">Microonde con grill da incasso 17 L</div></div>
+      <div class="tag-abs">&euro; 450,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/EMS4253TBX.jpg" alt="EMS4253TBX" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">EMS4253TBX</div><div class="ctype">Microonde con grill da incasso Serie 600 · 25 L</div></div>
+      <div class="tag-abs">&euro; 480,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/LMS4253TMK.jpg" alt="LMS4253TMK" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">LMS4253TMK</div><div class="ctype">Microonde con grill da incasso 25 L</div></div>
+      <div class="tag-abs">&euro; 600,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 2.500,00</span></div>
+    
+    <div class="foot-r"><span><span class="badge-e" style="border-color:#888;color:#aaa">E</span> prodotto esclusivo &mdash; Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+</div><div class="sheet" style="--accent:#1a3a6b">
+  <div class="head">
+    <div class="h-title">Set <span>Gold</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/electrolux_logo.png" alt="Electrolux" style="height:26px" onerror="this.outerHTML='<b style=\'font-size:20px;letter-spacing:.5px\'>Electrolux</b>'">
+    </div>
+  </div>
+  <div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KGG75362K.jpg" alt="KGG75362K" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KGG75362K</div>
+          <div class="ctype">Piano Gas on Glass 75 cm</div>
+          <ul class="cspecs"><li>Manopole Step Power (9 livelli)</li><li>Bruciatori SpeedBurner +20%</li><li>Bruciatore Wok multicorona</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KGG953753K.jpg" alt="KGG953753K" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KGG953753K</div>
+          <div class="ctype">Piano Gas on Glass FlameLight 90 cm</div>
+          <ul class="cspecs"><li>Bruciatori Vertical Flame +20%</li><li>Bruciatore Hi-Power 3,8 kW</li><li>Connessione Hob²Hood</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 340,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/EIS82550I.jpg" alt="EIS82550I" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>EIS82550I</div>
+          <div class="ctype">Piano Induzione Serie 700 SenseBoil Doppio Bridge 80 cm</div>
+          <ul class="cspecs"><li>5 zone cottura Windmill</li><li>Funzione SenseBoil · Doppio Bridge</li><li>Hob²Hood · funzione Power</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 410,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/CIV83443CT.jpg" alt="CIV83443CT" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>CIV83443CT</div>
+          <div class="ctype">Piano Induzione 80 cm — Serie 600</div>
+          <ul class="cspecs"><li>4 zone cottura</li><li>Funzione Bridge</li><li>Comandi SliderTouch</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 320,00</div>
+    </div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KOHHH04K.jpg" alt="KOHHH04K" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KOHHH04K</div>
+          <div class="ctype">Forno 300 Multifunzione 60 cm</div>
+          <ul class="cspecs"><li>5 funzioni di cottura</li><li>Grill 1700 W</li><li>Pulizia Aqua Cleaning</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KOIGH04K.jpg" alt="KOIGH04K" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KOIGH04K</div>
+          <div class="ctype">Forno 300 Multifunzione 60 cm</div>
+          <ul class="cspecs"><li>7 funzioni di cottura</li><li>Grill 1700 W</li><li>Pulizia Aqua Cleaning</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 90,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KOCDH77X2.jpg" alt="KOCDH77X2" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KOCDH77X2</div>
+          <div class="ctype">Forno vapore SteamCrisp Serie 700 60 cm</div>
+          <ul class="cspecs"><li>9 funzioni · SteamCrisp 25% vapore</li><li>Funzione Pizza · InfiSpace teglia XL</li><li>Pulizia Aqua Cleaning</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 480,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KL52E100S.jpg" alt="KL52E100S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KL52E100S</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 500</div>
+          <ul class="cspecs"><li>13 coperti · Classe E</li><li>47 dB(A)</li><li>AirDry · vasca inox</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KL62B201S.jpg" alt="KL62B201S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KL62B201S</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 600</div>
+          <ul class="cspecs"><li>14 coperti · Classe B</li><li>44 dB(A) · classe emissione B</li><li>AirDry · vasca inox</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 260,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KL72A201S.jpg" alt="KL72A201S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KL72A201S</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 700</div>
+          <ul class="cspecs"><li>14 coperti · Classe A</li><li>42 dB(A) · Wi-Fi</li><li>AirDry · Vasca XXL inox</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 340,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KNA6LE18S.jpg" alt="KNA6LE18S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KNA6LE18S</div>
+          <div class="ctype">Frigocongelatore combinato incasso 177 cm — Serie 600</div>
+          <ul class="cspecs"><li>Classe E · 219 kWh/anno</li><li>Low Frost · AI CoolAssist</li><li>34 dB(A) · classe silenziosità B</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/LNA7NE18S.jpg" alt="LNA7NE18S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">LNA7NE18S</div>
+          <div class="ctype">Frigocongelatore combinato da incasso 177 cm — Serie 700</div>
+          <ul class="cspecs"><li>Classe E · 216 kWh/anno</li><li>257 litri totali</li><li>TwinTech Total No Frost</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 100,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KNA7TE75S.jpg" alt="KNA7TE75S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KNA7TE75S</div>
+          <div class="ctype">Frigocongelatore combinato incasso 70 cm — Serie 700 MaxiSpace</div>
+          <ul class="cspecs"><li>Classe E · 247 kWh/anno</li><li>TwinTech Total No Frost · AI CoolAssist</li><li>35 dB(A) · classe silenziosità B</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 550,00</div>
+    </div><div class="cell empty"></div></div>
+  </div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/MO318GXE.jpg" alt="MO318GXE" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">MO318GXE</div><div class="ctype">Microonde con grill da incasso 17 L</div></div>
+      <div class="tag-abs">&euro; 450,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/EMS4253TBX.jpg" alt="EMS4253TBX" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">EMS4253TBX</div><div class="ctype">Microonde con grill da incasso Serie 600 · 25 L</div></div>
+      <div class="tag-abs">&euro; 480,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/LMS4253TMK.jpg" alt="LMS4253TMK" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">LMS4253TMK</div><div class="ctype">Microonde con grill da incasso 25 L</div></div>
+      <div class="tag-abs">&euro; 600,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 2.700,00</span></div>
+    
+    <div class="foot-r"><span><span class="badge-e" style="border-color:#888;color:#aaa">E</span> prodotto esclusivo &mdash; Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+</div><div class="sheet" style="--accent:#1a3a6b">
+  <div class="head">
+    <div class="h-title">Set <span>Platinum</span></div>
+    <div class="h-sub">Varianti &amp; opzioni</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/electrolux_logo.png" alt="Electrolux" style="height:26px" onerror="this.outerHTML='<b style=\'font-size:20px;letter-spacing:.5px\'>Electrolux</b>'">
+    </div>
+  </div>
+  <div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/EIS62453.jpg" alt="EIS62453" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">EIS62453</div>
+          <div class="ctype">Piano Induzione Serie 700 SenseBoil 60 cm</div>
+          <ul class="cspecs"><li>4 zone cottura Windmill</li><li>Funzione SenseBoil · Bridge</li><li>Hob²Hood · funzione Power</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/EIS82550I.jpg" alt="EIS82550I" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>EIS82550I</div>
+          <div class="ctype">Piano Induzione Serie 700 SenseBoil Doppio Bridge 80 cm</div>
+          <ul class="cspecs"><li>5 zone cottura Windmill</li><li>Funzione SenseBoil · Doppio Bridge</li><li>Hob²Hood · funzione Power</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 200,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/EIV85456.jpg" alt="EIV85456" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">EIV85456</div>
+          <div class="ctype">Piano Induzione Serie 600 FlexiBridge con PowerSlide 80 cm</div>
+          <ul class="cspecs"><li>4 zone Windmill · Zona XXL</li><li>Funzione FlexiBridge · PowerSlide</li><li>Hob²Hood</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 310,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KCC84453CK.jpg" alt="KCC84453CK" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KCC84453CK</div>
+          <div class="ctype">Piano Induzione 83 cm con cappa filtrante integrata</div>
+          <ul class="cspecs"><li>4 zone + Doppia funzione Bridge</li><li>FlexiPower Management · Hob²Hood</li><li>Cappa filtrante 630 m³/h · filtri carbone</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 1.100,00</div>
+    </div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KOCDH77X2.jpg" alt="KOCDH77X2" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KOCDH77X2</div>
+          <div class="ctype">Forno vapore SteamCrisp Serie 700 60 cm</div>
+          <ul class="cspecs"><li>9 funzioni · SteamCrisp 25% vapore</li><li>Funzione Pizza · InfiSpace teglia XL</li><li>Pulizia Aqua Cleaning</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KOCDP67H.jpg" alt="KOCDP67H" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KOCDP67H</div>
+          <div class="ctype">Forno vapore Serie 700 SteamCrisp pirolitico 60 cm</div>
+          <ul class="cspecs"><li>8 funzioni di cottura</li><li>Pulizia pirolitica Pyroluxe PLUS</li><li>Cottura a vapore 25%</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 170,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KOBBS39X.jpg" alt="KOBBS39X" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">KOBBS39X</div>
+          <div class="ctype">Forno multifunzione a vapore SteamBoost 60 cm</div>
+          <ul class="cspecs"><li>15 funzioni di cottura</li><li>Cottura a vapore 100% · Steamify</li><li>Termosonda FoodProbe</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 370,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KL52D201S.jpg" alt="KL52D201S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KL52D201S</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 500</div>
+          <ul class="cspecs"><li>14 coperti · Classe D</li><li>44 dB(A) · classe emissione B</li><li>AirDry · vasca inox</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KL62B201S.jpg" alt="KL62B201S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KL62B201S</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 600</div>
+          <ul class="cspecs"><li>14 coperti · Classe B</li><li>44 dB(A) · classe emissione B</li><li>AirDry · vasca inox</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 120,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KL72A201S.jpg" alt="KL72A201S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KL72A201S</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm — Serie 700</div>
+          <ul class="cspecs"><li>14 coperti · Classe A</li><li>42 dB(A) · Wi-Fi</li><li>AirDry · Vasca XXL inox</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 200,00</div>
+    </div><div class="cell empty"></div></div>
+  </div><div class="cat-section">
+    <div class="cat-grid"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/LNA7NE18S.jpg" alt="LNA7NE18S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">LNA7NE18S</div>
+          <div class="ctype">Frigocongelatore combinato da incasso 177 cm — Serie 700</div>
+          <ul class="cspecs"><li>Classe E · 216 kWh/anno</li><li>257 litri totali</li><li>TwinTech Total No Frost</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KNA7CE18S1.jpg" alt="KNA7CE18S1" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KNA7CE18S1</div>
+          <div class="ctype">Frigocongelatore combinato incasso 177 cm — Serie 700</div>
+          <ul class="cspecs"><li>Classe E · 217 kWh/anno</li><li>TwinTech Total No Frost · AI CoolAssist</li><li>37 dB(A) · classe silenziosità C</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 150,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/KNG8TD75S.jpg" alt="KNG8TD75S" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel"><span class="badge-e" title="Prodotto esclusivo">E</span>KNG8TD75S</div>
+          <div class="ctype">Frigocongelatore combinato incasso 70 cm — Serie 800 MaxiSpace</div>
+          <ul class="cspecs"><li>Classe D · 197 kWh/anno</li><li>TwinTech Total No Frost · GreenZone+</li><li>35 dB(A) · classe silenziosità B</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 650,00</div>
+    </div><div class="cell empty"></div></div>
+  </div>
+  <div class="opt-strip">
+    <span class="opt-lbl">Opzioni</span><div class="mcell">
+      <div class="mthumb"><img src="img/KVMDE46X.jpg" alt="KVMDE46X" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">KVMDE46X</div><div class="ctype">Microonde con grill compatto 45 cm — Serie 500</div></div>
+      <div class="tag-abs">&euro; 1.130,00</div>
+    </div><div class="mcell">
+      <div class="mthumb"><img src="img/KVLBE08X.jpg" alt="KVLBE08X" onerror="this.style.display='none'"></div>
+      <div><div class="cmodel">KVLBE08X</div><div class="ctype">Forno multifunzione compatto 45 cm con microonde CombiQuick</div></div>
+      <div class="tag-abs">&euro; 1.370,00</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 3.600,00</span></div>
+    
+    <div class="foot-r"><span><span class="badge-e" style="border-color:#888;color:#aaa">E</span> prodotto esclusivo &mdash; Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+</div>
+</body></html>

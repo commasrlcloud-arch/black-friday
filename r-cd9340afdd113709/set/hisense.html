@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta name="robots" content="noindex"><meta charset="UTF-8"><meta name="viewport" content="width=1170">
+<title>Set Hisense 2026</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+@page{size:A4 landscape;margin:0}
+body{font-family:'Inter',-apple-system,'Segoe UI',sans-serif;background:#fff;color:#1e1e1e;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:1122px;height:793px;margin:22px auto;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.12);display:flex;flex-direction:column;overflow:hidden;page-break-after:always}
+@media print{.sheet{width:100%;height:100vh;margin:0;box-shadow:none}}
+.head{background:#fff;color:#1a1a1a;display:flex;align-items:center;gap:22px;padding:8px 34px;border-bottom:3px solid var(--accent)}
+.h-title{font-size:21px;font-weight:800}.h-title span{color:var(--accent)}
+.h-sub{font-size:11px;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:#999}
+.h-logos{margin-left:auto;display:flex;align-items:center;gap:16px}
+.h-logos img{display:block}
+.h-logos .l-comma{height:17px;filter:brightness(0)}
+.h-logos .l-brand{height:26px}
+.h-logos .l-x{color:#d5d5d5;font-size:19px;font-weight:300}
+.cat-section{flex:1;display:flex;flex-direction:column}
+.cat-section:not(:last-of-type) .cat-grid>.cell:not(:first-child){border-bottom:1px solid #e0e0e0}
+.cat-grid{flex:1;display:grid;grid-template-columns:repeat(4,1fr)}
+.cell{display:flex;flex-direction:column;justify-content:center;padding:6px 11px 5px;background:#fff;overflow:hidden}
+.ctop{flex:0 0 auto;display:flex;gap:8px;align-items:flex-start;min-height:0}
+.cell.empty{background:#fff}
+.thumb{width:82px;height:82px;flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px}
+.thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.noimg{font-size:8px;color:#aaa;text-align:center;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+.cbody{flex:1;min-width:0}
+.cmodel{font-size:11px;font-weight:800;color:#1a1a1a;word-break:break-all}
+.badge-e{display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;border:1.5px solid var(--accent);color:var(--accent);border-radius:50%;font-size:8px;font-weight:900;line-height:1;margin-right:3px;vertical-align:1px}
+.ctype{font-size:8.5px;color:#666;font-weight:600;margin:1px 0 3px;line-height:1.25}
+.cspecs{list-style:none;font-size:8.5px;line-height:1.38;color:#333}
+.cspecs li{position:relative;padding-left:8px;margin-bottom:1px}
+.cspecs li::before{content:'';position:absolute;left:0;top:4px;width:3px;height:3px;border-radius:50%;background:var(--accent)}
+.tag-plus{margin:2px 0 0 90px;font-size:11.5px;font-weight:900;color:var(--accent)}
+.tag-abs{font-size:12px;font-weight:900;color:#1a1a1a;white-space:nowrap}
+.opt-strip{display:flex;align-items:center;gap:16px;background:#fff;padding:6px 34px;border-top:1px solid #e0e0e0}
+.opt-lbl{font-size:13px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:#bbb;line-height:1.2;flex-shrink:0}
+.mcell{display:flex;align-items:center;gap:10px;flex:1}
+.mthumb{width:60px;height:60px;flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:3px}
+.mthumb img{max-width:100%;max-height:100%;object-fit:contain}
+.mthumb .noimg{font-size:7px}
+.foot{background:#fff;border-top:3px solid var(--accent);display:flex;align-items:center;gap:20px;padding:8px 34px}
+.set-ribbon{display:flex;align-items:center;gap:12px;background:var(--accent);padding:6px 16px;border-radius:4px}
+.set-ribbon .rl{font-size:8.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.85);line-height:1.1;max-width:60px}
+.set-ribbon .rp{font-size:23px;font-weight:900;color:#fff}
+.warranty{display:flex;align-items:center;gap:12px;color:#555;font-size:8.5px;line-height:1.4;max-width:350px}
+.warranty img{height:50px;width:auto;flex-shrink:0}
+.warranty b{color:#1a1a1a}
+.foot-r{margin-left:auto;text-align:right;color:#999;font-size:8.5px;line-height:1.5}
+.cvr{justify-content:center;align-items:center;position:relative;border-top:8px solid var(--accent);border-bottom:8px solid var(--accent)}
+.cvr-box{display:flex;flex-direction:column;align-items:center;gap:2px}
+.cvr-logos{display:flex;align-items:center;gap:34px;margin-bottom:26px}
+.cvr-logos .cvr-comma{height:44px;filter:brightness(0)}
+.cvr-logos .cvr-x{color:#d5d5d5;font-size:40px;font-weight:200}
+.cvr-title{font-size:30px;font-weight:900;letter-spacing:-.3px}
+.cvr-sub{font-size:12px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:#999;margin-top:6px}
+.cvr-date{position:absolute;right:34px;bottom:20px;font-size:8.5px;font-weight:700;color:#999}
+.cvr-foot{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:8.5px;color:#aaa}
+.cat-section.opt{flex:0 0 auto;border-bottom:none}
+.cat-section.opt .cell:first-child{border-right:1px solid rgba(0,0,0,.12);background:#f4f4f4}
+
+.sheet{--accent:#009999}
+.hz-body{flex:1;display:flex;min-height:0}
+.hz-cats{flex:1;display:flex;flex-direction:column}
+.hz-row{flex:1;display:grid;grid-template-columns:repeat(3,1fr)}
+.hz-row .cell:not(:first-child){border-bottom:1px solid #e0e0e0}
+.hz-rail{width:158px;flex-shrink:0;border-left:2px solid var(--accent);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:16px 12px;text-align:center;background:#f5faf7}
+.hz-rail img{max-width:100%;max-height:150px;object-fit:contain}
+.hz-rail .tv{font-size:11px;font-weight:800;color:#222;line-height:1.3}
+.hz-rail .ig{color:#c0392b;font-weight:900;font-style:italic;letter-spacing:2px;font-size:14px;text-transform:uppercase}
+
+.gdot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3fae4e;margin-right:4px;vertical-align:-1px}
+.hz-rail .imm{font-size:9px;font-weight:700;color:#2e7d3a;line-height:1.3}
+.hz-legend{display:flex;gap:14px;align-items:center;font-size:8.5px;color:#555}
+
+.foot .foot-r{margin-left:auto;text-align:right;color:#999;font-size:8.5px;line-height:1.5}
+</style></head><body>
+<div class="sheet cvr" style="--accent:#009999">
+  <div class="cvr-box">
+    <div class="cvr-logos">
+      <img class="cvr-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="cvr-x">|</span>
+      <img class="cvr-brand" src="img/hisense_logo.png" alt="Hisense" style="height:52px" onerror="this.outerHTML='<b style=\'font-size:44px\'>Hisense</b>'">
+    </div>
+  </div>
+  <div class="cvr-foot">COMMA SRL &mdash; Via Marcantonio Colonna 3/A, 88100 Catanzaro Lido &mdash; Tel. 0961 360003 &mdash; www.commasrl.eu</div>
+  <div class="cvr-date">Aggiornato al 30/09/2026</div>
+</div><div class="sheet">
+  <div class="head">
+    <div class="h-title">Set <span>Silver</span></div>
+    <div class="h-sub">Varianti</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/hisense_logo.png" alt="Hisense" style="height:20px" onerror="this.outerHTML='<b style=\'font-size:18px\'>Hisense</b>'">
+    </div>
+  </div>
+  <div class="hz-body">
+    <div class="hz-cats"><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HI601FM.jpg" alt="HI601FM" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HI601FM</div>
+          <div class="ctype">Piano induzione 60 cm</div>
+          <ul class="cspecs"><li>4 zone - vetroceramica nera</li><li>Power Management</li><li>Funzione SmartBoil</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HI842SC.jpg" alt="HI842SC" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HI842SC</div>
+          <div class="ctype">Piano induzione 80 cm</div>
+          <ul class="cspecs"><li>4 zone - vetroceramica nera</li><li>Power Management - SmartBoil</li><li>Funzione SmartCooking</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 300,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HI8532BSCE.jpg" alt="HI8532BSCE" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HI8532BSCE</div>
+          <div class="ctype">Piano induzione 80 cm</div>
+          <ul class="cspecs"><li>5 zone - Super Zone 23 cm</li><li>Connect Zone - PowerBoost</li><li>Installazione a filo - 7400 W</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 500,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/BI65346ADBGWIFI.jpg" alt="BI65346ADBGWIFI" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">BI65346ADBGWIFI</div>
+          <div class="ctype">Forno multifunzione incasso 60 cm - WiFi</div>
+          <ul class="cspecs"><li>77 L - 22 funzioni</li><li>Funzione Pizza 300 gradi</li><li>Sonda temperatura</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/BSA6633PBG8.jpg" alt="BSA6633PBG8" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">BSA6633PBG8</div>
+          <div class="ctype">Forno vapore pirolitico 60 cm</div>
+          <ul class="cspecs"><li>77 L - Classe A+ - 24 funzioni</li><li>Steam Add Plus - sonda temperatura</li><li>Pulizia pirolitica - teglia AirFry</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 330,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/BSA66346PBGWIFI.jpg" alt="BSA66346PBGWIFI" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">BSA66346PBGWIFI</div>
+          <div class="ctype">Forno vapore pirolitico 60 cm - WiFi</div>
+          <ul class="cspecs"><li>77 L - Classe A+ - 24 funzioni</li><li>Steam Add Plus - ConnectLife</li><li>Pulizia pirolitica - sonda temperatura</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 380,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HV642C65.jpg" alt="HV642C65" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HV642C65</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm</div>
+          <ul class="cspecs"><li>14 coperti - Classe C</li><li>6 programmi</li><li>Auto Dry</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HV642D62.jpg" alt="HV642D62" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HV642D62</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm</div>
+          <ul class="cspecs"><li>14 coperti - Classe D</li><li>6 programmi</li><li>Auto Dry - Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 170,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HV673B66.jpg" alt="HV673B66" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HV673B66</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm</div>
+          <ul class="cspecs"><li>16 coperti - Classe B</li><li>7 programmi</li><li>Auto Dry - Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 320,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/MBI54240E.jpg" alt="MBI54240E" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">MBI54240E</div>
+          <div class="ctype">Frigo combinato incasso 177 cm</div>
+          <ul class="cspecs"><li>No Frost - Classe E</li><li>Capacita totale 246 L</li><li>Cerniere a traino</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/RB3B280NEWE1.jpg" alt="RB3B280NEWE1" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">RB3B280NEWE1</div>
+          <div class="ctype">Frigo combinato incasso 193 cm</div>
+          <ul class="cspecs"><li>Total No Frost - Classe E</li><li>Capacita totale 284 L</li><li>Cerniere a traino</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 440,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/RB3B370SAWD1.jpg" alt="RB3B370SAWD1" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">RB3B370SAWD1</div>
+          <div class="ctype">Frigo combinato incasso 193 x 70 cm</div>
+          <ul class="cspecs"><li>Total No Frost - Classe D</li><li>Capacita totale 377 L</li><li>Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 800,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HB20MOBX5G.jpg" alt="HB20MOBX5G" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HB20MOBX5G</div>
+          <div class="ctype">Microonde con grill da incasso - h 38 cm</div>
+          <ul class="cspecs"><li>20 litri</li><li>8 programmi</li><li>Micro 800 W / Grill 1000 W</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div></div>
+    <div class="hz-rail">
+      <div class="ig">In omaggio</div>
+      <img src="img/tv50.jpg" alt="Smart TV QLED 50"">
+      <div class="tv">Smart TV QLED 50&quot;</div>
+      <div class="imm"><i class="gdot"></i>Consegna immediata insieme al set</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 2.850,00</span></div>
+    <div class="hz-legend"><span><i class="gdot"></i>Omaggio consegnato immediatamente insieme al set</span></div>
+    <div class="foot-r"><span>Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+</div><div class="sheet">
+  <div class="head">
+    <div class="h-title">Set <span>Gold</span></div>
+    <div class="h-sub">Varianti</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/hisense_logo.png" alt="Hisense" style="height:20px" onerror="this.outerHTML='<b style=\'font-size:18px\'>Hisense</b>'">
+    </div>
+  </div>
+  <div class="hz-body">
+    <div class="hz-cats"><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HI842SC.jpg" alt="HI842SC" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HI842SC</div>
+          <div class="ctype">Piano induzione 80 cm</div>
+          <ul class="cspecs"><li>4 zone - vetroceramica nera</li><li>Power Management - SmartBoil</li><li>Funzione SmartCooking</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HI8532BSCE.jpg" alt="HI8532BSCE" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HI8532BSCE</div>
+          <div class="ctype">Piano induzione 80 cm</div>
+          <ul class="cspecs"><li>5 zone - Super Zone 23 cm</li><li>Connect Zone - PowerBoost</li><li>Installazione a filo - 7400 W</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 200,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HEH6432BSCWF.jpg" alt="HEH6432BSCWF" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HEH6432BSCWF</div>
+          <div class="ctype">Piano induzione aspirante 60 cm</div>
+          <ul class="cspecs"><li>4 zone - AreaFlex</li><li>Cappa integrata 458 m3/h - aspirante o filtrante</li><li>Installazione a filo - ConnectZone</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 1.100,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HO66MB.jpg" alt="HO66MB" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HO66MB</div>
+          <div class="ctype">Forno pirolitico 60 cm - PizzaChef</div>
+          <ul class="cspecs"><li>77 L - Classe A++ - 24 funzioni</li><li>Funzione Pizza Pro 350 gradi in 3:30</li><li>Pulizia pirolitica - ConnectLife</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/BI614P8B.jpg" alt="BI614P8B" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">BI614P8B</div>
+          <div class="ctype">Forno vapore pirolitico 60 cm</div>
+          <ul class="cspecs"><li>77 L - 26 funzioni</li><li>Steam Add Pro - pirolitico</li><li>Funzione Pizza 320 gradi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">Stesso prezzo</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/BAS614P8B.jpg" alt="BAS614P8B" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">BAS614P8B</div>
+          <div class="ctype">Forno vapore pirolitico 60 cm - AirFry</div>
+          <ul class="cspecs"><li>77 L - 26 funzioni</li><li>Steam Add Pro - AirFry</li><li>Funzione Pizza 320 gradi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 150,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HV642D62.jpg" alt="HV642D62" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HV642D62</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm</div>
+          <ul class="cspecs"><li>14 coperti - Classe D</li><li>6 programmi</li><li>Auto Dry - Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HV643D62.jpg" alt="HV643D62" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HV643D62</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm</div>
+          <ul class="cspecs"><li>16 coperti - Classe D</li><li>6 programmi</li><li>Auto Dry - Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 100,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HV673A65.jpg" alt="HV673A65" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HV673A65</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm</div>
+          <ul class="cspecs"><li>16 coperti - Classe A</li><li>7 programmi</li><li>Auto Dry - Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 240,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/MBI54240E.jpg" alt="MBI54240E" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">MBI54240E</div>
+          <div class="ctype">Frigo combinato incasso 177 cm</div>
+          <ul class="cspecs"><li>No Frost - Classe E</li><li>Capacita totale 246 L</li><li>Cerniere a traino</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/RB3B280NEWE1.jpg" alt="RB3B280NEWE1" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">RB3B280NEWE1</div>
+          <div class="ctype">Frigo combinato incasso 193 cm</div>
+          <ul class="cspecs"><li>Total No Frost - Classe E</li><li>Capacita totale 284 L</li><li>Cerniere a traino</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 440,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/RB3B370SAWD1.jpg" alt="RB3B370SAWD1" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">RB3B370SAWD1</div>
+          <div class="ctype">Frigo combinato incasso 193 x 70 cm</div>
+          <ul class="cspecs"><li>Total No Frost - Classe D</li><li>Capacita totale 377 L</li><li>Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 800,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HB20MOBX5G.jpg" alt="HB20MOBX5G" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HB20MOBX5G</div>
+          <div class="ctype">Microonde con grill da incasso - h 38 cm</div>
+          <ul class="cspecs"><li>20 litri</li><li>8 programmi</li><li>Micro 800 W / Grill 1000 W</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div></div>
+    <div class="hz-rail">
+      <div class="ig">In omaggio</div>
+      <img src="img/tv55.jpg" alt="Smart TV QLED 55"">
+      <div class="tv">Smart TV QLED 55&quot;</div>
+      <div class="imm"><i class="gdot"></i>Consegna immediata insieme al set</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 3.800,00</span></div>
+    <div class="hz-legend"><span><i class="gdot"></i>Omaggio consegnato immediatamente insieme al set</span></div>
+    <div class="foot-r"><span>Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+</div><div class="sheet">
+  <div class="head">
+    <div class="h-title">Set <span>Platinum</span></div>
+    <div class="h-sub">Varianti</div>
+    <div class="h-logos">
+      <img class="l-comma" src="img/comma-logo-white.png" alt="Comma" onerror="this.outerHTML='<b>COMMA</b>'">
+      <span class="l-x">|</span>
+      <img class="l-brand" src="img/hisense_logo.png" alt="Hisense" style="height:20px" onerror="this.outerHTML='<b style=\'font-size:18px\'>Hisense</b>'">
+    </div>
+  </div>
+  <div class="hz-body">
+    <div class="hz-cats"><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HI8532BSCE.jpg" alt="HI8532BSCE" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HI8532BSCE</div>
+          <div class="ctype">Piano induzione 80 cm</div>
+          <ul class="cspecs"><li>5 zone - Super Zone 23 cm</li><li>Connect Zone - PowerBoost</li><li>Installazione a filo - 7400 W</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HEH6432BSCWF.jpg" alt="HEH6432BSCWF" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HEH6432BSCWF</div>
+          <div class="ctype">Piano induzione aspirante 60 cm</div>
+          <ul class="cspecs"><li>4 zone - AreaFlex</li><li>Cappa integrata 458 m3/h - aspirante o filtrante</li><li>Installazione a filo - ConnectZone</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 900,00</div>
+    </div><div class="cell empty"></div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/BAS614A8B.jpg" alt="BAS614A8B" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">BAS614A8B</div>
+          <div class="ctype">Forno vapore incasso 60 cm</div>
+          <ul class="cspecs"><li>77 L - Steam Add Pro</li><li>Sonda temperatura</li><li>Funzione Pizza 300 gradi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/BAS614P8B.jpg" alt="BAS614P8B" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">BAS614P8B</div>
+          <div class="ctype">Forno vapore pirolitico 60 cm - AirFry</div>
+          <ul class="cspecs"><li>77 L - 26 funzioni</li><li>Steam Add Pro - AirFry</li><li>Funzione Pizza 320 gradi</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 150,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/BFS615S8B.jpg" alt="BFS615S8B" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">BFS615S8B</div>
+          <div class="ctype">Forno vapore 100% incasso 60 cm</div>
+          <ul class="cspecs"><li>77 L - Steam Add Pro 100% vapore</li><li>Sonda temperatura</li><li>App hOn</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 250,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HV642D62.jpg" alt="HV642D62" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HV642D62</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm</div>
+          <ul class="cspecs"><li>14 coperti - Classe D</li><li>6 programmi</li><li>Auto Dry - Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HV643D62.jpg" alt="HV643D62" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HV643D62</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm</div>
+          <ul class="cspecs"><li>16 coperti - Classe D</li><li>6 programmi</li><li>Auto Dry - Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 100,00</div>
+    </div><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HV673A65.jpg" alt="HV673A65" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HV673A65</div>
+          <div class="ctype">Lavastoviglie integrata totale 60 cm</div>
+          <ul class="cspecs"><li>16 coperti - Classe A</li><li>7 programmi</li><li>Auto Dry - Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">+ &euro; 240,00</div>
+    </div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/RB3B370SAWD1.jpg" alt="RB3B370SAWD1" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">RB3B370SAWD1</div>
+          <div class="ctype">Frigo combinato incasso 193 x 70 cm</div>
+          <ul class="cspecs"><li>Total No Frost - Classe D</li><li>Capacita totale 377 L</li><li>Cerniere Sliding</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div><div class="hz-row"><div class="cell">
+      <div class="ctop">
+        <div class="thumb"><img src="img/HB20MOBX5G.jpg" alt="HB20MOBX5G" onerror="this.style.display='none'"></div>
+        <div class="cbody">
+          <div class="cmodel">HB20MOBX5G</div>
+          <div class="ctype">Microonde con grill da incasso - h 38 cm</div>
+          <ul class="cspecs"><li>20 litri</li><li>8 programmi</li><li>Micro 800 W / Grill 1000 W</li></ul>
+        </div>
+      </div>
+      <div class="tag-plus">&nbsp;</div>
+    </div><div class="cell empty"></div><div class="cell empty"></div></div></div>
+    <div class="hz-rail">
+      <div class="ig">In omaggio</div>
+      <img src="img/tv65.jpg" alt="Smart TV QLED 65"">
+      <div class="tv">Smart TV QLED 65&quot;</div>
+      <div class="imm"><i class="gdot"></i>Consegna immediata insieme al set</div>
+    </div>
+  </div>
+  <div class="foot">
+    <div class="set-ribbon"><span class="rl">Set completo</span><span class="rp">&euro; 4.850,00</span></div>
+    <div class="hz-legend"><span><i class="gdot"></i>Omaggio consegnato immediatamente insieme al set</span></div>
+    <div class="foot-r"><span>Prezzi IVA esclusa &mdash; Listino 2026 &mdash; aggiornato al 30/09/2026</span></div>
+  </div>
+</div>
+</body></html>
