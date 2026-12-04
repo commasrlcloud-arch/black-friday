@@ -1,8 +1,5 @@
-# pubblico solo la pagina promo
+# pubblico solo i PDF, in cartella dal nome non indovinabile (link visibili solo ai clienti loggati su commasrl.eu)
 *
 !.gitignore
-!index.html
-!img_*.jpg
-!logo_comma_bianco.png
-!black-friday.pdf
-!selezione-70.pdf
+!r-cd9340afdd113709/
+!r-cd9340afdd113709/*.pdf
